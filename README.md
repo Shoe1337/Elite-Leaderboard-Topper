@@ -36,7 +36,7 @@ default:
 					viewIndex, propIndex, prop->dwPropertyId, prop->value.type);
 				break;
 ```
-This is basically requesting the game to print all the pveiws tables that are currently active, this will print it to xbWatson or any othe rdebugging program you decide to you (may have to alter it slightly) 
+This is basically requesting the game to print all the pveiws tables that are currently active, this will print it to xbWatson or any other debugging program you decide to you (may have to alter it slightly) 
 ```
 View 0 = Accuracy leaderboard
 Index 0 | ID 0x10000026 | INT32 | Prestige / rank group
