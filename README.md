@@ -9,7 +9,7 @@ In the source you will see various things, some of which you may know more than 
 Lets start with the leaderboard values and how i managed to grab certain ones so it didnt just max everything and anything. 
 
 in the source you will see a XSessionWriteStats one has been commented out which is the one we will take a quick look at. 
-
+``` cpp
 switch (prop->value.type) {
 case XUSER_DATA_TYPE_INT32:
 				sprintf(buf, "View:%lu Index:%lu ID:0x%08X INT32:%d\r\n",
@@ -35,9 +35,9 @@ default:
 				sprintf(buf, "View:%lu Index:%lu ID:0x%08X Type:%u\r\n",
 					viewIndex, propIndex, prop->dwPropertyId, prop->value.type);
 				break;
-
+```
 This is basically requesting the game to print all the pveiws tables that are currently active, this will print it to xbWatson or any othe rdebugging program you decide to you (may have to alter it slightly) 
-
+```
 View 0 = Accuracy leaderboard
 Index 0 | ID 0x10000026 | INT32 | Prestige / rank group
 Index 1 | ID 0x20000021 | INT64 | XP / profile progression
@@ -63,7 +63,7 @@ Index 2 | ID 0x20000001 | INT64 | Kills
 Index 3 | ID 0x10000003 | INT32 | Deaths
 Index 4 | ID 0x10000018 | INT32 | Unknown / supporting kills stat
 Index 5 | ID 0x1000001B | INT32 | Unknown / supporting kills stat
-
+```
 this is the result you should get but will list your leaderboard current stats instead. this is just a trimmed down and labelled version from what i could gather. 
 
 Now that we have them value i took them n made my own method to set them: see below. 
