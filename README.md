@@ -67,7 +67,7 @@ Index 5 | ID 0x1000001B | INT32 | Unknown / supporting kills stat
 this is the result you should get but will list your leaderboard current stats instead. this is just a trimmed down and labelled version from what i could gather. 
 
 Now that we have them value i took them n made my own method to set them: see below. 
-
+``` cpp
 if (viewIndex == 1 &&
 				propIndex == 3 &&
 				prop->dwPropertyId == 0x10000020 &&
@@ -103,7 +103,7 @@ if (viewIndex == 0 &&
 {
 				prop->value.i64Data = INT64_MAX;
 }
-
+```
 This is requesting to set the specific view tables to what value i want them to be, So instead of seeing 11th level one and just maxed out values i wanted to be a little different to everyone else. 
 Note on the timeplayed its being read in seconds so you need to convert days to seconds. 
 
