@@ -1,3 +1,8 @@
+Massive credits to MyCrowSoft, for building and originally selling this to Nexus who then released it. 
+Check out [xbGuard](https://xbguard.live/)
+![alt text](https://i.vgy.me/PtBLCF.png "xbGuard")
+
+
 # Elite-Leaderboard-Topper
 Tool used to max out leaderboard stats on most games not all 
 
