@@ -1,0 +1,6 @@
+﻿  Entry.cpp
+EliteLeaderboardTopper\Entry.cpp(19): warning C4018: '<' : signed/unsigned mismatch
+EliteLeaderboardTopper\Entry.cpp(33): warning C4018: '<' : signed/unsigned mismatch
+  Generating code
+d:\downloads\eliteleaderboardtopper\eliteleaderboardtopper\eliteleaderboardtopper\entry.cpp(22): warning C4756: overflow in constant arithmetic
+  Finished generating code
